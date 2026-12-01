@@ -1,0 +1,809 @@
+query,pillar,source_type,runs,new_orgs
+"""Black History Month"" 2026 ""employee resource group"" announces company healthcare",credit,earned_media,1,0
+Juneteenth 2025 employees observance company press release logistics OR construction,credit,press_release,1,0
+"""supplier diversity"" program announces 2026 utilities company",credit,press_release,1,0
+"""innovation challenge"" employees ideas company announces 2026 manufacturing",voice,press_release,1,2
+internal hackathon employees ideas company news 2025 finance bank,voice,company_newsroom,1,5
+"""psychological safety"" company values press release 2025 ""speak up"" retail",voice,press_release,1,0
+"""Great Place to Work"" certified 2026 company announces ""ideas"" employees Ohio",both,award_list,1,0
+"""Best Places to Work"" 2026 business journal winners culture employees voice",both,award_list,1,0
+heritage month speaker series employees company 2026 construction OR engineering firm,credit,company_newsroom,1,0
+"idea submission program employees company ""good ideas come from anywhere"" CEO 2025 interview",voice,earned_media,1,0
+"""Black History Month"" employees celebrate company announces February 2026 [wire]",credit,press_release,1,0
+"""employee resource group"" Black History Month panel speaker company 2026 [wire]",credit,press_release,1,0
+Juneteenth employees company observance event 2025 announces [wire],credit,press_release,1,0
+employees innovation challenge ideas company launches 2025 OR 2026 [wire],voice,press_release,1,2
+"""psychological safety"" employees speak up culture company announces [wire]",voice,press_release,1,1
+Black History Month 2026 employees ERG Black employee network [corp newsrooms],credit,company_newsroom,1,0
+employee hackathon winners announced 2025 company employees ideas [wire],voice,press_release,1,1
+"CEO ""every voice"" employees ideas heard company culture launches program 2026 [wire]",voice,press_release,1,0
+"""supplier diversity"" employees recognized contributions company announces 2026 [wire]",credit,press_release,1,0
+"""Great Place to Work"" certified 2026 employees ""speak up"" OR voice OR ideas [wire]",both,award_list,1,2
+celebrates Black History Month with employees manufacturing February 2026,credit,company_newsroom,1,2
+Black History Month employee resource group healthcare system event 2026,credit,other,1,1
+Juneteenth observance employees 2025 logistics company newsroom,credit,other,1,0
+supplier diversity announces 2025 construction company Texas,credit,other,1,0
+Black History Month 2026 employees celebrate utility company Ohio,credit,company_newsroom,1,0
+celebrates Black History Month credit union OR bank employees 2026,credit,press_release,1,1
+employee spotlight series recognizes employees company blog 2026 hospitality,credit,company_newsroom,1,2
+Juneteenth 2025 company celebrates employees event Georgia Atlanta business,credit,earned_media,1,1
+heritage month speaker series employees 2026 retail company news,credit,other,1,0
+university staff Black History Month 2026 employee resource group event celebrates,credit,other,1,0
+employee innovation challenge winners announced 2026 healthcare system employees submitted ideas,voice,company_newsroom,1,1
+"""stop work"" authority speak up safety culture construction company 2025 employees",voice,earned_media,1,2
+"""psychological safety"" chief learning officer interview 2025 hrdive",voice,interview,1,1
+"employee idea contest ""shark tank"" internal employees pitch ideas 2026 company retail OR hospitality",voice,company_newsroom,1,1
+university OR school district staff innovation challenge ideas funded employees 2026 nonprofit,voice,company_newsroom,1,1
+"""ideas from anywhere"" OR ""best idea wins"" employees program launches 2025 prnewswire",voice,press_release,1,1
+internal hackathon employees 2025 utility company newsroom ideas,voice,other,1,0
+kaizen employee ideas program manufacturing plant 2025 employees submitted ideas implemented,voice,other,1,0
+"employee suggestion program 2026 hospital OR logistics ""ideas"" implemented frontline employees",voice,other,1,0
+"CEO interview ""learning from failure"" culture employees ideas 2025 Texas OR California OR Ohio",voice,other,1,0
+10-K 2025 human capital speak up employees ideas recognition program belonging,both,10-K,1,4
+Top Workplaces 2026 CEO says employees ideas heard recognition program Texas healthcare,both,press_release,1,1
+business journal 2026 culture feature listening employees recognition program Midwest company,both,press_release,1,1
+Best Places to Work 2026 employees suggestions implemented CEO quote Florida OR Carolina,both,press_release,1,1
+Top Workplaces 2026 leader says feel heard employees recognition Pennsylvania OR New Jersey,both,press_release,1,1
+Great Place to Work 2026 certified Georgia employees idea program launched CEO quote,both,press_release,1,0
+Best Places to Work 2026 employee recognition program launched Ohio manufacturing,both,award_list,1,0
+Fast Company Best Workplaces for Innovators 2026 employees ideas program technology,both,award_list,1,0
+job posting employee engagement manager belonging recognition programs 2026 hospital system,both,job_posting,1,0
+Fortune Best Workplaces 2026 peer recognition launched financial services,both,award_list,1,0
+"""employee ideas"" program results 2025 manufacturer Michigan OR Wisconsin OR Indiana continuous improvement team members",voice,press_release,1,1
+"""psychological safety"" hospital system leaders speak up initiative 2026 nurses",voice,other,1,2
+"""innovation challenge"" employees logistics OR trucking OR warehouse company drivers ideas 2025",voice,company_newsroom,1,1
+engineering firm OR consulting firm internal innovation program employees ideas funded 2026 announces,voice,award_list,1,1
+employee-driven innovation program launched 2026 city OR county government employees ideas,voice,other,1,2
+employee hackathon 2026 retail company associates ideas winners announced newsroom,voice,company_newsroom,1,1
+"""innovation challenge"" employees 2026 bank OR credit union employees submitted ideas winners",voice,other,1,0
+"""speak up"" program launches employees 2026 utility OR energy company safety culture",voice,other,1,0
+hotel OR restaurant company employee idea program team members suggestions implemented 2025 announces,voice,other,1,0
+"CEO says ""ideas can come from anyone"" employees company 2026 interview",voice,other,1,0
+Juneteenth employees celebrate company announces June 2025 paid holiday observance,credit,other,1,0
+Black History Month employees honored hospital MI IL PA 2026,credit,other,1,1
+supplier diversity award summit program 2026 utility announces,credit,press_release,1,1
+employee resource group launches 2025 ERG,credit,press_release,1,1
+Black History Month 2026 newsroom construction engineering,credit,company_newsroom,1,4
+Juneteenth 2026 employees celebration manufacturing,credit,other,1,1
+Hispanic Heritage Month employees 2025 NC FL,credit,company_newsroom,1,1
+employee recognition awards nonprofit 2026,credit,company_newsroom,1,2
+belonging report 2025 impact report,credit,impact_report,1,2
+Black History Month tech company employees 2026 Black employee network,credit,other,1,0
+10-K fiscal 2025 human capital suggestion idea program recognition awards manufacturing,both,10-K,1,3
+annual impact report 2025 employees ideas recognition peer-to-peer belonging,both,impact_report,1,1
+Great Place to Work certified 2026 recognition program healthcare,both,press_release,1,4
+job posting director belonging 2026 ERGs recognition,both,job_posting,1,1
+best companies group 2026 Juneteenth Black History Month,both,company_newsroom,1,1
+ERG awards 2026,both,award_list,1,1
+directors belonging job posting 2026 ERG recognition,both,company_newsroom,1,1
+Top Workplaces 2026 employee ideas suggestion program Illinois Michigan Minnesota,both,award_list,1,0
+Fast Company innovators 2026 hackathon pitch competition,both,award_list,1,0
+business journal 2026 employee idea program frontline,both,other,1,0
+GPTW 2026 psychological safety manufacturing logistics retail,both,press_release,1,0
+"""Best Workplaces for Innovators"" 2026 Fast Company employees ideas program company announces",voice,press_release,1,1
+"employee ideas program ""ideas submitted"" 2026 construction OR contractor company newsroom",voice,earned_media,1,2
+"Becker's CEO interview speak up culture ""psychological safety"" health system 2026",voice,earned_media,1,1
+"tech company ""hack week"" OR ""innovation sprint"" employees 2025 engineering blog all employees can submit",voice,company_newsroom,1,2
+"""Week of Innovation"" OR ""Innovation Week"" employees ideas company 2026 healthcare OR insurance OR bank",voice,other,1,0
+"""just culture"" OR ""psychological safety"" manufacturing plant employees speak up 2026 plant manager",voice,other,1,0
+"""Shingo"" OR ""lean"" employee-led improvement ideas per employee 2025 company announces culture of continuous improvement",voice,other,1,0
+"nonprofit OR foundation staff ""idea"" fund OR ""innovation fund"" employees propose 2026 announces internal",voice,other,1,0
+"airline OR railroad OR trucking frontline employees ""safety"" speak up no retaliation program 2025 announces",voice,other,1,0
+Black History Month 2026 blog architecture firm OR design firm,credit,other,1,0
+Black History Month 2026 newsroom Black employees utility energy,credit,company_newsroom,1,1
+Black History Month 2026 employees stories law firm accounting consulting,credit,company_newsroom,1,2
+Black History Month 2026 trucking freight logistics,credit,company_newsroom,1,1
+Black History Month Feb 2026 restaurant hotel grocery,credit,press_release,1,1
+Black History Month 2026 bank ERG Charlotte Atlanta Chicago,credit,company_newsroom,1,0
+Black History Month 2026 manufacturer plant,credit,company_newsroom,1,1
+Black History Month 2026 school district college staff,credit,other,1,2
+Black History Month 2026 insurance ERG,credit,company_newsroom,1,1
+Juneteenth 2025 celebration employees company news TX OH VA TN,credit,other,1,0
+10-K 2025 human capital variant,both,10-K,1,19
+"""Fast Company"" ""Best Workplaces for Innovators"" 2026 manufacturing OR healthcare OR retail employees submit ideas press release",voice,press_release,1,2
+"""Innovation Challenge"" employees 2026 winners announced insurance company newsroom employees pitched",voice,earned_media,1,1
+"health system ""innovation fund"" OR ""idea fund"" employees submitted ideas 2026 frontline staff awarded",voice,press_release,1,1
+"""intrapreneur"" OR ""intrapreneurship"" program employees pitch ideas executives 2026 company announces",voice,company_newsroom,1,1
+"""Top Workplaces"" innovation award 2026 company employees ideas ""innovation"" press release manufacturing",voice,other,1,0
+"employees ""submitted ideas"" company-wide ideation challenge 2026 retailer OR grocer OR restaurant brand newsroom",voice,other,1,0
+"""psychological safety"" CEO says teams speak up interview 2026 Fast Company OR Forbes company leader",voice,other,1,0
+"frontline employee ideas AI use cases submitted company 2026 ""employees submitted"" use cases program",voice,other,1,0
+"school district OR hospital ""employee suggestion"" OR ""idea box"" program 2025 results announced local news",voice,other,1,0
+AEC Innovators Award 2025 winners employee idea program architecture engineering construction firm,voice,other,1,0
+Black History Month 2026 real estate property management blog,credit,other,1,0
+Black History Month 2026 environmental civil engineering,credit,company_newsroom,1,0
+Black History Month 2026 health system newsroom,credit,company_newsroom,1,1
+Black History Month 2026 staffing marketing agency,credit,company_newsroom,1,1
+Black History Month 2026 water utility telecom cable,credit,company_newsroom,1,0
+Black History Month 2026 homebuilder building products,credit,company_newsroom,1,2
+Black History Month 2026 nonprofit foundation,credit,company_newsroom,1,1
+Black History Month 2026 aerospace defense,credit,other,1,1
+Black History Month 2026 pharma biotech ERG,credit,other,1,0
+Black History Month 2026 software cybersecurity ERG blog,credit,other,1,0
+10-K 2025 human capital sector variant,both,10-K,1,17
+"""Best Workplaces for Innovators"" 2025 Fast Company named employees pitch ideas internal program",voice,earned_media,1,2
+"Ohio OR Pennsylvania OR Minnesota company ""employee ideas"" OR ""employee-led"" innovation program 2026 announces team members",voice,company_newsroom,1,1
+"Florida OR Georgia OR Carolina company internal hackathon OR ""innovation day"" employees 2026 ideas winners",voice,other,1,1
+named to Fast Company 2026 Best Workplaces for Innovators employees ideas hospital OR university OR bank OR utility,voice,other,1,0
+"Fast Company Best Workplaces for Innovators 2026 ""employee"" ""idea"" program company newsroom manufacturing OR energy OR logistics OR food",voice,other,1,0
+"Best Workplaces for Innovators 2026 Fast Company ""every employee"" ideas hackathon marketing agency OR software company announces",voice,other,1,0
+Texas company employees innovation contest winners 2026 ideas from team members newsroom,voice,other,1,0
+"""Great Place to Work"" 2026 company ""employees"" ""ideas"" innovation challenge hackathon newsroom healthcare OR bank",voice,other,1,0
+"""learning from failure"" OR ""failure wall"" OR ""failure forward"" company employees share mistakes program 2025 2026",voice,other,1,0
+"""speak up"" culture CEO letter OR interview employees raise concerns without fear manufacturing OR chemicals company 2026",voice,other,1,0
+Juneteenth 2026 company celebrates employees newsroom wire,credit,other,1,0
+AAPI Heritage Month employees celebrate 2026 ERG,credit,company_newsroom,1,1
+Women's History Month 2026 manufacturing utility,credit,company_newsroom,1,1
+supplier diversity 2026 newsroom retailer healthcare,credit,other,1,0
+Pride Month 2025 ERG event Midwest,credit,company_newsroom,1,1
+Black History Month 2026 retailer distributor associates,credit,other,1,0
+Black History Month 2026 hospital TX GA FL,credit,company_newsroom,1,0
+Black History Month 2026 county city employees ERG WA OR CA,credit,company_newsroom,1,1
+Hispanic Heritage Month 2026 employees ERG,credit,company_newsroom,1,1
+employee spotlight series 2026 manufacturing engineering,credit,company_newsroom,1,3
+"city government OR transit agency employee ""innovation"" ideas program 2026 employees propose pilot funded",voice,company_newsroom,1,1
+"hospital nurses idea challenge ""shared governance"" OR ""nurse innovation"" frontline ideas funded 2026 health system news",voice,other,1,1
+"college OR university staff ""idea"" challenge employees awarded 2026 ""staff innovation"" campus news",voice,company_newsroom,1,1
+"manufacturer ""operator"" ideas ""kaizen"" OR ""continuous improvement"" award employees 2026 plant recognized employee-driven",voice,award_list,1,1
+"""Innovation Top Workplaces"" 2026 company news employees ideas program ""we encourage"" ideas from every level press release",voice,other,1,0
+"employee idea program ""ideas implemented"" 2026 airline OR airport OR port OR shipping company news",voice,other,1,0
+"electric cooperative OR water utility employees innovation team ideas program 2026 news ""employee"" suggestions",voice,other,1,0
+"""psychological safety"" training rollout all employees company announces 2026 leaders manufacturing OR retail OR bank press release",voice,other,1,0
+"CEO podcast OR interview ""best ideas come from"" frontline employees company 2026 leadership",voice,other,1,0
+Seattle OR Denver OR Chicago OR Atlanta company employees innovation challenge OR hackathon 2026 business journal,voice,other,1,0
+award list 2026 leader quote variant,both,press_release,1,7
+Best Places to Work 2026 Colorado Arizona Washington idea implemented,both,award_list,1,0
+Top Workplaces Innovation award Wisconsin Ohio Indiana leader quote,both,award_list,1,0
+credit union Best Places to Work employee ideas program,both,award_list,1,0
+Black History Month 2026 credit union employees celebrate,credit,press_release,1,1
+Black History Month 2026 engineering firm Texas employees,credit,company_newsroom,1,0
+Black History Month 2026 transit authority employees,credit,earned_media,1,1
+Black History Month 2026 pharma New Jersey employees celebrate,credit,company_newsroom,1,0
+Black History Month 2026 biotech Massachusetts employees,credit,other,1,0
+Black History Month 2026 electric cooperative Georgia employees,credit,other,1,0
+Black History Month 2026 community bank Ohio employees,credit,other,1,0
+Black History Month 2026 manufacturing Michigan employees celebrate,credit,other,1,0
+employee spotlight series 2026 architecture firm,credit,other,1,0
+Black Employee Network 2026 telecom,credit,other,1,0
+10-K 2025 human capital Juneteenth/culture champion/pulse variants,both,10-K,1,10
+10-K 2025 idea suggestion medical device hospital pharmacy,both,10-K,1,0
+Black History Month 2026 water utility employees,credit,company_newsroom,1,1
+Black History Month 2026 airline employees,credit,other,1,1
+Black History Month lunch and learn 2026 employees,credit,other,1,1
+celebrates Black History Month company 2026 Pennsylvania employees,credit,other,1,0
+celebrates Black History Month staffing firm 2026,credit,other,1,0
+Black History Month 2026 hospital North Carolina employees honored,credit,other,1,0
+Black History Month 2026 hotel employees celebrate,credit,other,1,0
+Black History Month 2026 food beverage company employees celebrate,credit,other,1,0
+Black History Month 2026 railroad employees,credit,other,1,0
+Black History Month 2026 auto dealer group employees,credit,other,1,0
+Fast Company Best Workplaces for Innovators 2026 construction employees ideas submitted,voice,award_list,1,0
+city employee innovation program ideas submitted 2026 city manager,voice,company_newsroom,1,0
+university staff innovation grants employees ideas 2026,voice,company_newsroom,1,2
+engineering firm internal innovation program employee ideas funded 2026,voice,company_newsroom,1,0
+hospital innovation fund staff ideas awarded 2026 frontline employees,voice,earned_media,1,1
+school district employee idea program innovation 2026 staff ideas implemented,voice,company_newsroom,1,2
+"""hack week"" employees 2026 company hackathon ideas shipped",voice,company_newsroom,1,2
+logistics company innovation challenge employees ideas 2026 winners,voice,other,1,0
+health system psychological safety speak up initiative 2026 Becker's,voice,other,1,0
+Fast Company Best Workplaces for Innovators 2026 prnewswire employees pitch ideas leadership,voice,press_release,1,0
+county government employee innovation awards 2026 staff ideas saved taxpayers,voice,company_newsroom,1,0
+community college employee innovation grants staff ideas 2026,voice,company_newsroom,1,2
+state agency employee innovation challenge Texas OR Virginia OR Colorado 2026 employees ideas,voice,company_newsroom,1,0
+Best Workplaces for Innovators 2025 press release employees ideas internal incubator,voice,press_release,1,1
+insurance company employee innovation challenge 2026 ideas from every level,voice,earned_media,1,0
+community bank employee idea program 2026 innovation committee staff suggestions,voice,earned_media,1,1
+"manufacturer ""idea"" program employees implemented ideas 2026 Ohio plant",voice,other,1,0
+nurses innovation challenge frontline ideas health system 2026 shark tank staff,voice,other,1,0
+architecture firm internal research grants employees propose projects 2026,voice,other,1,0
+"""listening tour"" CEO employees human capital 10-K 2025 insurer Connecticut",both,10-K,1,0
+"""Culture Champion"" awards employees human capital 10-K 2025 credit union Pennsylvania",both,10-K,1,0
+"""peer recognition"" awards employees human capital 10-K 2025 REIT Texas",both,10-K,1,1
+Black History Month employee resource groups human capital 10-K 2025 medical device Minnesota,both,10-K,1,0
+"""town hall"" ""ask me anything"" employees human capital 10-K 2025 software Washington",both,10-K,1,0
+Juneteenth holiday employees business resource groups human capital 10-K 2025 retailer Georgia,both,10-K,1,1
+"""Idea Bank"" employees human capital bank holding company 2025 annual report 10-K Ohio",both,10-K,1,0
+"""spot awards"" employees human capital 10-K 2025 trucking Arkansas",both,10-K,1,0
+hackathon employees ideas human capital 10-K 2025 semiconductor California,both,10-K,1,0
+"""employee suggestion"" program human capital 10-K 2025 utility Wisconsin",both,10-K,1,0
+"""psychological safety"" speak up employees human capital 10-K 2025 hospital operator Tennessee",both,10-K,1,0
+general contractor employees submit ideas innovation program superintendent field ideas 2026,voice,earned_media,1,2
+retailer associates ideas program store employees suggestions implemented 2026 CEO,voice,company_newsroom,1,1
+Mayo Clinic OR Cleveland Clinic OR Kaiser employee idea innovation program 2026 caregivers ideas,voice,company_newsroom,1,1
+"nonprofit staff-led innovation fund employees ideas 2026 ""innovation fund"" internal",voice,company_newsroom,1,1
+utility company employee ideas innovation program 2026 frontline crews ideas funded,voice,earned_media,1,0
+airline OR airport employee idea program 2026 frontline ideas implemented innovation,voice,company_newsroom,1,1
+police department OR fire department employee suggestion innovation program 2026 ideas implemented chief,voice,other,1,0
+public library staff innovation grant ideas 2026 library system employees,voice,other,1,0
+law firm innovation program associates staff ideas fund 2026,voice,other,1,0
+food manufacturer employee innovation challenge 2026 Fast Company workplaces innovators consumer packaged goods,voice,other,1,0
+"""Eureka"" innovation program employees submit ideas implemented human capital 10-K 2025 industrial Illinois",both,10-K,1,0
+"employees submit ideas ""innovation challenge"" implemented human capital 10-K 2025 packaging Georgia",both,10-K,1,0
+"""recognition awards"" annual employees nominated by peers human capital 10-K 2025 staffing OR education",both,10-K,1,0
+"CEO ""skip-level"" OR ""roundtable"" employees feedback ideas human capital 10-K 2025 biotech Massachusetts",both,10-K,1,1
+"""Employee Resource Groups"" Juneteenth ""Pride"" heritage month human capital 10-K 2025 REIT",both,10-K,1,1
+"employee ideas program ""suggestions"" acted on human capital 10-K 2025 mining OR aerospace Colorado",both,10-K,1,0
+"""Juneteenth"" employees celebrate human capital 10-K 2025 airline OR cruise OR homebuilder",both,10-K,1,0
+"""anonymous"" speak up hotline ""suggestion box"" OR ""idea box"" employees human capital 10-K 2025 manufacturer Indiana",both,10-K,1,0
+"""idea"" ""innovation"" hackathon OR ""shark tank"" employees human capital 10-K 2025 bank Virginia",both,10-K,1,0
+"""Black History Month"" ""Hispanic Heritage"" celebrations employees human capital 10-K 2025 consumer goods",both,10-K,1,0
+"""Best Workplaces for Innovators"" 2026 healthcare hospital employees ideas press release",voice,press_release,1,0
+"""Best Workplaces for Innovators"" 2026 real estate OR energy OR transportation employees ideas",voice,company_newsroom,1,1
+"""Best Workplaces for Innovators"" 2026 financial services bank employees innovation program ideas",voice,press_release,1,1
+"""Best Workplaces for Innovators"" 2026 skilled labor category winners employees ideas",voice,other,1,0
+"""Best Workplaces for Innovators"" 2026 education nonprofit category winner employees",voice,other,1,0
+"""Best Workplaces for Innovators"" 2026 manufacturing industrial employees idea program",voice,other,1,0
+Fortune Best Workplaces 2026 employees ideas innovation program leaders listen,voice,other,1,0
+Inc. Best Workplaces 2026 employees ideas implemented founder says anyone can propose,voice,other,1,0
+"""employee listening sessions"" CEO executive team held human capital 10-K 2025 retailer Ohio",both,10-K,1,1
+"""open door"" ""frontline"" employees ideas ""safety suggestions"" recognition human capital 10-K 2025 railroad OR utility OR energy",both,10-K,1,1
+"""Service Awards"" OR ""Service Excellence"" OR ""Hero awards"" employees nominated human capital 10-K 2025 hospital OR senior living",both,10-K,1,1
+"""employee-led"" ""resource groups"" ""Juneteenth"" ""Veterans"" human capital 10-K 2025 semiconductor OR aerospace Arizona",both,10-K,1,3
+"""Women's History Month"" ""Pride Month"" ""Juneteenth"" employee events human capital 10-K 2025 staffing",both,10-K,1,1
+"""Employee Idea"" platform OR portal submit ideas leadership reviews human capital 10-K 2025 insurer Iowa",both,10-K,1,0
+"""continuous improvement"" ""employee-submitted ideas"" implemented human capital 10-K 2025 steel OR chemicals Pennsylvania",both,10-K,1,0
+"""Founder's Award"" OR ""President's Award"" OR ""Values Award"" employees recognized human capital 10-K 2025 software Texas",both,10-K,1,0
+"""innovation week"" OR ""innovation day"" OR ""innovation fair"" employees human capital 10-K 2025 medical device Florida",both,10-K,1,0
+"""Great Place to Work"" recognition ""shout-out"" OR ""kudos"" employees awards human capital 10-K 2025 bank Michigan",both,10-K,1,0
+"""employee resource groups"" named groups women Black Hispanic veterans human capital 10-K fiscal 2025 restaurant OR hotel",both,10-K,1,3
+"""CEO"" ""town halls"" ""Q&A"" employees questions answered human capital 10-K 2025 REIT OR real estate",both,10-K,1,1
+"""Heritage Month"" OR ""Black History Month"" celebrations employees human capital 10-K 2025 utility OR water",both,10-K,1,0
+"""employee recognition"" ""values-based"" awards quarterly CEO recognizes human capital 10-K 2025 education OR training",both,10-K,1,2
+"""business resource groups"" Juneteenth observed human capital 10-K 2025 trucking OR logistics OR airline",both,10-K,1,0
+"employees ""submitted"" ideas ""implemented"" annual ""idea"" program human capital 10-K 2025 homebuilder OR building products",both,10-K,1,0
+"""employee of the quarter"" OR ""employee of the year"" awards human capital 10-K 2025 community bank South Carolina",both,10-K,1,0
+"""hackathon"" employees AI ideas human capital 10-K 2025 insurance OR fintech OR payments",both,10-K,1,0
+"""ideas from employees"" OR ""ideas from our employees"" improvement program human capital 10-K 2025 oil gas Oklahoma",both,10-K,1,0
+"""feedback"" ""pulse"" ""you said we did"" employees acted on feedback human capital 10-K 2025 consumer products",both,10-K,1,0
+"university ""innovation"" staff idea award facilities employees 2026 Chancellor recognizes staff-led improvement",voice,company_newsroom,1,2
+"engineering consulting firm ""innovation challenge"" OR ""innovation grant"" employees 2026 ENR",voice,press_release,1,2
+employee-driven innovation program launches 2026 company announces ideas every employee press release,voice,press_release,1,1
+"""innovation challenge"" employees 2026 winners announced company-wide submissions Minnesota OR Wisconsin OR Michigan",voice,other,1,0
+employee shark tank pitch internal 2026 Georgia OR Florida OR Carolina,voice,other,1,0
+county health department public health staff innovation mini-grants employees ideas 2026,voice,other,1,0
+transit agency employee idea program 2026 frontline operators suggestions implemented,voice,other,1,0
+hospital psychological safety nurses speak up program results 2026 chief nursing officer,voice,other,1,0
+farm cooperative OR agriculture company employee ideas program 2026 innovation Iowa OR Nebraska OR Kansas,voice,other,1,0
+staffing OR accounting firm innovation employees submit ideas 2026 partners fund pilot idea,voice,other,1,0
+"""ideas"" employees ""innovation week"" 2026 hospital OR bank OR university OR city winners pitched leadership",voice,company_newsroom,1,1
+"employee suggestion program savings 2026 county OR city ""employee suggestion"" awards ideas adopted",voice,other,1,1
+"state government employees ""innovation"" awards 2026 governor recognizes state employees ideas saved",voice,company_newsroom,1,1
+"healthcare system ""innovation"" ""frontline"" ideas submitted 2025 program Becker's employees pitch",voice,company_newsroom,1,1
+hackathon employees 2026 bank OR insurer OR hospital OR utility internal hackathon ideas moved to production,voice,company_newsroom,1,1
+"tech company ""hackathon"" 2026 employees all functions non-engineers ideas leadership quote",voice,other,1,1
+"""intrapreneur"" program employees 2026 company launches internal incubator staff pitch US",voice,other,1,0
+"""psychological safety"" company leaders program employees speak up 2026 CEO says mistakes ideas",voice,other,1,0
+K-12 teachers staff innovation grants district foundation 2026 educators propose ideas funded,voice,other,1,0
+electric cooperative OR water district OR port authority employee innovation ideas 2026 program,voice,other,1,0
+"""fiscal 2026"" employee resource groups Juneteenth Pride heritage human capital 10-K retailer OR apparel",both,10-K,1,2
+"""anonymous"" ""ask the CEO"" OR ""ask leadership"" employee questions platform human capital 10-K 2025 biotech OR pharma",both,10-K,1,1
+"""recognition program"" ""peer-to-peer"" employees points awards human capital 10-K 2025 distribution OR wholesale",both,10-K,1,2
+"""Employee Resource Groups"" ""Heritage Month"" ""Women's History Month"" events hosted human capital 10-K 2025 insurer",both,10-K,1,1
+"""fiscal 2026"" employees recognition awards peer-nominated human capital 10-K software OR cybersecurity",both,10-K,1,0
+"""fiscal 2026"" CEO town hall listening sessions employees feedback human capital 10-K manufacturing",both,10-K,1,0
+"""Culture Award"" OR ""Core Values Award"" OR ""Spirit Award"" employees nominated human capital 10-K 2025 bank Missouri OR Kansas",both,10-K,1,0
+"""employee innovation"" program submissions reviewed committee funded ideas human capital 10-K 2025 chemicals OR materials",both,10-K,1,0
+"""Juneteenth"" ""paid holiday"" OR ""company holiday"" employees human capital 10-K 2025 healthcare services OR physician",both,10-K,1,0
+employee innovation fund awards winners 2026 health system Ohio OR Pennsylvania OR New York staff projects funded,voice,company_newsroom,1,1
+"""employee ideas"" program results 2026 manufacturer plant CEO continuous improvement ideas per employee",voice,earned_media,1,1
+"""Idea Fest"" OR ""Ideas Fest"" OR ""Innovation Day"" employees company 2026 submitted ideas finalists",voice,other,1,0
+architecture engineering firm innovation employees ideas 2026 AEC Innovators award employee-owned,voice,other,1,0
+bank employees innovation Spark OR Ideation program 2026 bank announces employee ideas launched products,voice,other,1,0
+telehealth OR pharmacy OR dental company employees idea challenge 2026 internal innovation winners,voice,other,1,0
+nonprofit hospital foundation innovation grants employees clinicians propose 2026 awarded recipients staff-led,voice,other,1,0
+homebuilder OR real estate developer employee ideas innovation program 2026 team members submit,voice,other,1,0
+military OR Air Force OR Army civilian employees idea program 2026 innovation airmen ideas funded,voice,other,1,0
+trucking OR freight OR warehouse company drivers ideas program 2026 employees suggestions implemented,voice,other,1,0
+"""fiscal 2026"" peer recognition program employees nominate colleagues values awards human capital 10-K",both,10-K,1,3
+"""fiscal 2026"" employee resource groups named ERGs Black Hispanic women veterans LGBTQ human capital 10-K semiconductor OR electronics",both,10-K,1,1
+"""fiscal 2026"" employees submit ideas innovation challenge suggestion program human capital 10-K industrial OR machinery",both,10-K,1,0
+"""fiscal 2026"" Heritage Month Black History Month Juneteenth employees celebrate human capital 10-K food OR beverage",both,10-K,1,0
+"""fiscal 2026"" CEO ""town hall"" employees questions submitted human capital 10-K healthcare OR medical",both,10-K,1,0
+"""fiscal 2026"" recognition awards employees annual ceremony excellence human capital 10-K education OR services",both,10-K,1,0
+"""fiscal 2026"" hackathon OR ""innovation week"" employees human capital 10-K",both,10-K,1,0
+"""fiscal 2026"" psychological safety speak up employees voice human capital 10-K",both,10-K,1,0
+"""fiscal 2026"" business resource groups executive sponsors Juneteenth human capital 10-K restaurant OR consumer",both,10-K,1,0
+"""fiscal 2026"" employee listening tour OR ""listening sessions"" executives visited sites human capital 10-K",both,10-K,1,0
+"""Best Workplaces for Innovators"" 2026 globenewswire employees ideas innovation council",voice,press_release,1,1
+"""Best Workplaces for Innovators"" 2025 ""employee-led"" OR ""employee-driven"" ideas press release",voice,press_release,1,1
+"""Best Workplaces for Innovators"" 2026 ""hackathon"" employees",voice,earned_media,1,0
+"""Best Workplaces for Innovators"" 2026 ""innovation grants"" OR ""innovation fund"" employees",voice,other,1,0
+"""Best Workplaces for Innovators"" 2026 ""psychological safety"" OR ""safe to"" employees ideas",voice,other,1,0
+"""Best Workplaces for Innovators"" 2026 Fast Company ""frontline"" employees ideas company",voice,other,1,0
+"""Best Workplaces for Innovators"" 2026 ""innovation challenge"" employees submitted",voice,other,1,0
+"""Best Workplaces for Innovators"" 2026 ranked press release ""every employee"" idea",voice,other,1,0
+employee spotlight Black History Month 2026 utility Virginia,credit,earned_media,1,1
+Black History Month 2026 law firm employees celebrate,credit,company_newsroom,1,2
+Black History Month 2026 construction company Florida employees,credit,earned_media,1,1
+Black History Month 2026 county employees honored Maryland,credit,other,1,0
+Black History Month 2026 university system employees recognized Alabama,credit,other,1,0
+Black History Month 2026 employee spotlight series insurance Illinois,credit,other,1,0
+Black History Month 2026 employee resource group manufacturing Indiana,credit,other,1,0
+Black History Month 2026 health system Tennessee employees,credit,other,1,0
+Black History Month 2026 nonprofit Atlanta staff celebrates,credit,other,1,0
+Black History Month 2026 trade association members recognized,credit,other,1,0
+employee spotlight series 2026 manufacturer,credit,company_newsroom,2,0
+employee spotlight series 2026 hospital,credit,company_newsroom,2,3
+employee spotlight series 2026 electric cooperative,credit,company_newsroom,1,2
+employee spotlight 2026 community bank team member recognized,credit,earned_media,1,4
+employee spotlight series 2026 credit union,credit,press_release,1,1
+employee spotlight series 2026 staffing,credit,other,1,1
+employee spotlight series 2025 transit OR utility OR water,credit,company_newsroom,1,1
+employee spotlight series 2026 engineering firm,credit,company_newsroom,1,1
+"""quarterly"" ""all-hands"" CEO answers employee questions open forum human capital 10-K 2025 technology hardware",both,10-K,1,2
+"""Black Employee Network"" OR ""Women's Network"" OR ""Pride Network"" OR ""Veterans Network"" employees human capital 10-K 2025 energy OR oilfield",both,10-K,1,3
+"""employee resource groups"" ""Juneteenth"" events company-wide human capital 10-K 2025 biopharmaceutical OR diagnostics",both,10-K,1,1
+"""safety recognition"" OR ""safety awards"" drivers employees recognized annual banquet human capital 10-K 2025 trucking Tennessee OR Missouri",both,10-K,1,1
+"associates nominate peers ""Above and Beyond"" OR ""Shining Star"" OR ""Star Award"" recognition human capital 10-K 2025 bank holding Alabama OR Mississippi",both,10-K,1,0
+"team members ""idea"" ""suggestion"" program ""implemented"" restaurants stores human capital 10-K 2025 franchise",both,10-K,1,0
+"colleagues ""recognition"" ""CEO Award"" OR ""Chairman's Award"" OR ""President's Club"" nominated human capital 10-K 2025 financial services",both,10-K,1,0
+"""innovation"" ""employee ideas"" OR ""idea submissions"" OR ""ideation"" program human capital 10-K 2025 consumer goods OR household products",both,10-K,1,0
+"""culture committee"" OR ""employee advisory council"" OR ""employee council"" feedback to executives human capital 10-K 2025 bank Texas OR Louisiana",both,10-K,1,0
+"""employee advisory"" OR ""frontline advisory"" OR ""associate advisory"" council ideas senior leadership human capital 10-K 2025 retailer OR healthcare",both,10-K,1,0
+"""employee innovation"" program university health OR campus staff ""innovation challenge"" 2026 UC OR CSU OR SUNY OR Big Ten",voice,company_newsroom,1,2
+Baldrige Award 2025 recipient employees ideas improvement suggestions workforce,voice,other,1,0
+Shingo Prize 2026 recipient frontline employees improvement ideas culture company,voice,other,1,0
+hospital idea board OR huddle staff ideas implemented Lean 2026 health system results,voice,other,1,0
+credit union Spark Tank OR Shark Tank employees pitch 2026 CEO employees ideas funded,voice,other,1,0
+innovation grant employees awarded 2026 county OR city staff recipients announced municipal,voice,other,1,0
+ideas employees Chief Innovation Officer 2026 company-wide idea submission platform results announced,voice,other,1,0
+steel OR chemical OR paper mill employees ideas program 2026 team members suggestion rewards plant,voice,other,1,0
+museum OR zoo OR university press staff innovation ideas fund 2026 employees project funding internal,voice,other,1,0
+engineering firm idea program ENR 2026 employee-owners propose ideas fund prototypes,voice,other,1,0
+employee spotlight 2026 architecture firm studio team member,credit,company_newsroom,1,1
+employee spotlight 2026 airport airline railroad,credit,company_newsroom,1,2
+team member spotlight 2026 hotel resort,credit,other,1,2
+employee spotlight 2026 telecom cooperative broadband,credit,company_newsroom,1,2
+employee spotlight 2026 insurance agency,credit,other,2,2
+employee spotlight 2026 rural electric cooperative lineman Texas,credit,other,1,0
+employee spotlight 2026 community bank Iowa Nebraska Kansas,credit,other,1,0
+employee spotlight 2026 food manufacturer plant team member,credit,other,1,0
+employee spotlight 2026 auto dealership team member,credit,other,1,0
+employee spotlight 2026 biotech pharmaceutical company culture,credit,other,1,0
+"""employee resource groups"" including African American Hispanic LGBTQ women veterans named groups human capital 10-K 2025 REIT OR real estate",both,10-K,1,1
+"""employee resource groups"" named groups human capital 10-K 2025 staffing OR consulting OR professional services",both,10-K,1,2
+"""employee resource groups"" named groups human capital 10-K 2025 asset manager OR broker-dealer OR exchange OR payments",both,10-K,1,1
+"""employee resource groups"" members percent of employees participate named groups human capital 10-K 2025 airline OR railroad OR shipping",both,10-K,1,0
+"""employee resource groups"" named groups human capital 10-K 2025 aerospace defense contractor",both,10-K,1,0
+"""employee resource groups"" named groups human capital 10-K 2025 homebuilder OR building materials OR construction",both,10-K,1,0
+"""employee resource groups"" named groups human capital 10-K 2025 hospital OR health system OR dialysis OR physician practice",both,10-K,1,0
+"""employee resource groups"" named groups human capital 10-K 2025 medical device OR life sciences tools",both,10-K,1,0
+"""employee resource groups"" named groups human capital 10-K 2025 media OR gaming OR telecom OR cable",both,10-K,1,0
+"""employee resource groups"" named groups human capital 10-K 2025 mining OR metals OR paper OR forest products",both,10-K,1,0
+"city ""continuous improvement"" employees ideas submitted 2026 Texas OR Arizona OR Utah OR Florida city program staff",voice,earned_media,1,1
+"public utility district OR transit authority ""innovation"" employees awards 2026 board recognizes employee ideas",voice,company_newsroom,1,1
+"""innovation sprint"" OR ""ideathon"" employees 2026 company results ideas adopted leadership",voice,company_newsroom,1,2
+"hospital staff ""innovation"" ""shark tank"" 2026 employees pitched winners system Texas OR California OR Illinois",voice,company_newsroom,1,1
+Becker's hospital CEO psychological safety culture frontline staff speak up leaders 2026 interview,voice,other,1,0
+employee idea innovation program bank OR insurance Iowa OR Nebraska OR Ohio OR Indiana 2026 team members submit,voice,other,1,0
+school district innovation teachers staff proposals district-funded innovation grants superintendent 2025-26,voice,other,1,0
+tech company open door OR ask me anything CEO employees ideas 2026 any employee can propose project funded,voice,other,1,0
+consumer goods OR restaurant OR food company team members idea program 2026 frontline associate ideas became product,voice,other,1,0
+biotech OR pharma company employee idea competition 2026 innovation all employees submitted proposals funded,voice,other,1,0
+Juneteenth 2025 employees hospital 2026,credit,company_newsroom,1,2
+Juneteenth 2025 employees electric utility 2026,credit,other,1,0
+Juneteenth 2025 employees Texas,credit,other,1,1
+Juneteenth 2025 employees transit,credit,company_newsroom,1,2
+Juneteenth 2025 employees company celebrates Texas,credit,other,1,0
+Juneteenth 2025 employees credit union bank,credit,other,1,0
+Juneteenth 2026 employees electric cooperative utility,credit,other,1,0
+Juneteenth 2025 employees manufacturing plant Ohio Indiana Michigan,credit,other,1,0
+Juneteenth 2025 employees engineering architecture firm,credit,other,1,0
+Juneteenth 2026 nonprofit staff Georgia Alabama Mississippi,credit,other,1,0
+Juneteenth 2025 paid holiday Virginia Carolina,credit,other,1,0
+Juneteenth 2026 team members hotel restaurant,credit,other,1,0
+company-wide AI hackathon employees 2026 all roles built agents CEO said press release,voice,company_newsroom,1,2
+"""AI challenge"" employees 2026 bank OR insurer OR retailer internal ideas submitted thousands employees leaders",voice,company_newsroom,1,0
+"university medical center OR academic health ""staff innovation"" awards 2026 frontline staff ideas funded program launched",voice,company_newsroom,1,1
+health system AI innovation challenge staff submit ideas 2026 clinicians employees winners,voice,company_newsroom,1,1
+"""speak up"" culture employees company 2026 leadership program ""no retaliation"" ideas CEO town hall results US company",voice,company_newsroom,1,1
+"government agency ""innovation challenge"" employees 2026 federal OR state staff pitch ideas fund ""Innovation Lab"" employees",voice,other,1,1
+"""Innovation Day"" OR ""Innovation Showcase"" employees 2026 community bank OR health plan OR manufacturer finalists presented executives",voice,company_newsroom,1,0
+employee-owned company ideas ESOP employees innovation program 2026 employee-owners ideas implemented,voice,other,1,0
+utility OR energy company innovation challenge employees 2026 winners announced US electric gas,voice,other,1,0
+internal startup OR venture studio OR innovation lab employees pitch 2026 company non-tech US,voice,other,1,0
+"employees ""voice"" ""heard"" ""speak up"" culture program named ""Voices"" OR ""Pulse"" OR ""Connect"" human capital 10-K 2025 hospitality OR gaming",both,10-K,1,2
+"""Ask Me Anything"" OR ""AMA"" sessions with CEO employees human capital 10-K 2025",both,10-K,1,0
+"""Idea Bank"" OR ""idea portal"" OR ""idea platform"" employees submit human capital 10-K 2026",both,10-K,1,0
+"employees ""suggest"" improvements ""innovation committee"" OR ""innovation council"" OR ""innovation team"" human capital 10-K 2025 bank",both,10-K,1,0
+"""skip level"" meetings OR ""breakfast with the CEO"" OR ""lunch with the CEO"" OR ""coffee with the CEO"" employees human capital 10-K 2025",both,10-K,1,0
+"""CEO"" visits branches OR stores OR plants OR sites listen to employees ""listening"" human capital 10-K 2025 bank OR retailer OR manufacturer",both,10-K,1,0
+"employee ""focus groups"" feedback changes made ""as a result"" employee feedback led to human capital 10-K 2025",both,10-K,1,0
+"""ideas"" employees ""shark tank"" OR ""pitch"" OR ""innovation lab"" OR ""incubator"" internal program human capital 10-K 2025",both,10-K,1,0
+"""employee-driven"" OR ""bottom-up"" innovation ideas implemented savings human capital 10-K 2025 manufacturing Lean kaizen",both,10-K,1,0
+"""kaizen"" OR ""continuous improvement events"" employees ideas suggestions human capital 10-K 2025 manufacturer",both,10-K,1,0
+employee spotlight 2026 hospital Ohio Indiana Kentucky,credit,company_newsroom,1,1
+employee spotlight 2026 county utilities public works Florida Georgia,credit,company_newsroom,1,4
+employee of the year 2026 announced company honors team members Ohio,credit,company_newsroom,1,4
+employee spotlight 2026 senior living nursing home caregiver,credit,company_newsroom,1,2
+employee spotlight 2026 trucking logistics company driver,credit,company_newsroom,1,3
+employee recognition program 2026 launches Pennsylvania manufacturer,credit,other,1,0
+employee spotlight 2026 credit union Wisconsin Minnesota Illinois,credit,other,1,0
+team member spotlight 2026 community bank,credit,other,1,0
+meet our team employee spotlight 2026 engineering firm Colorado Arizona Utah,credit,other,1,0
+employee spotlight 2026 nonprofit staff North Carolina Virginia,credit,other,1,0
+"health system ""innovation"" ""caregivers"" ideas program 2026 Advocate OR Atrium OR Sutter OR Intermountain OR Providence employees",voice,company_newsroom,1,2
+community foundation OR United Way OR YMCA staff innovation fund internal 2026 employees ideas pilot,voice,company_newsroom,1,1
+"employees ""Innovation Challenge"" 2026 Texas OR Oklahoma OR Louisiana OR Tennessee OR Kentucky company winners announced ideas",voice,company_newsroom,1,1
+"employees ""Innovation Challenge"" 2026 Illinois OR Missouri OR Minnesota OR Indiana OR Ohio company internal winners ideas",voice,company_newsroom,1,1
+county employees innovation awards program 2026 Virginia OR Maryland OR North Carolina OR Georgia county government staff ideas,voice,other,1,0
+car dealership OR auto OR EV manufacturer employees idea program 2026 ideas suggested by workers implemented plant,voice,other,1,0
+media company OR newsroom employees hack day innovation week 2026 ideas staff proposals,voice,other,1,0
+employees Innovation Challenge 2026 Pennsylvania OR New Jersey OR Massachusetts OR Connecticut company winners announced ideas,voice,other,1,0
+employees Innovation Challenge 2026 Washington OR Oregon OR California OR Colorado OR Arizona company internal winners ideas,voice,other,1,0
+Best Workplaces for Innovators Fast Company 2026 named employees innovation program nonprofit OR university OR city,voice,other,1,0
+"2025 ESG report employees submit ideas ""employee ideas"" innovation program recognition awards company",both,impact_report,1,1
+"2025 impact report ""Juneteenth"" employees ERG celebration recognition awards manufacturing company",both,impact_report,1,0
+"""fiscal 2025"" ended September 2025 employee resource groups Juneteenth heritage human capital 10-K",both,10-K,1,0
+"""fiscal 2026"" ended April OR May 2026 employees recognition awards ERGs human capital 10-K",both,10-K,1,1
+"""fiscal 2025"" ended June 30, 2025 employees recognition awards peer nominated human capital 10-K software OR medical",both,10-K,1,0
+"""fiscal 2025"" ended March 31, 2025 CEO town hall employee ideas innovation program human capital 10-K",both,10-K,1,0
+"""fiscal 2026"" ended March 2026 employee resource groups recognition awards town hall human capital 10-K software",both,10-K,1,0
+"""fiscal 2026"" ended June 2026 employee resource groups named human capital 10-K",both,10-K,1,0
+"""fiscal 2026"" ended January 2026 retail associates recognition awards ideas feedback human capital 10-K",both,10-K,1,0
+"""fiscal 2026"" ended July OR August OR September 2026 employee resource groups recognition human capital 10-K",both,10-K,1,0
+"""fiscal 2026"" employees ""hackathon"" OR ""innovation"" OR ""ideas"" submitted program human capital annual report software",both,10-K,1,0
+"""fiscal 2026"" Black History Month OR Juneteenth OR ""Pride Month"" OR ""Hispanic Heritage"" employees human capital 10-K",both,10-K,1,0
+"""recognition platform"" OR ""recognition portal"" OR ""Bonusly"" OR ""Workhuman"" employees recognize colleagues human capital 10-K 2025",both,10-K,1,0
+"""Employee Appreciation Week"" OR ""Associate Appreciation"" OR ""Team Member Appreciation"" recognition celebrate human capital 10-K 2025",both,10-K,1,2
+"""years of service"" ""service anniversaries"" celebrated recognition awards program named human capital 10-K 2025 bank OR insurer",both,10-K,1,1
+"employee recognition ""Hero"" OR ""Champion"" OR ""MVP"" awards monthly nominated by coworkers human capital 10-K 2025 retailer OR restaurant",both,10-K,1,0
+"""DAISY Award"" OR ""nurse of the year"" OR ""caregiver of the year"" OR ""physician of the year"" recognition employees human capital 10-K 2025",both,10-K,1,0
+"""Driver of the Year"" OR ""Technician of the Year"" OR ""Teacher of the Year"" OR ""Associate of the Year"" recognition human capital 10-K 2025",both,10-K,1,0
+"""Chairman's Award"" OR ""CEO's Award"" OR ""Founders Award"" OR ""Legacy Award"" employees recognized exemplify values human capital 10-K 2025",both,10-K,1,0
+"""Lifetime Achievement"" OR ""Hall of Fame"" OR ""Circle of Excellence"" employees recognized annually human capital 10-K 2025",both,10-K,1,0
+"""thank you"" notes OR ""gratitude"" OR ""shout-outs"" employees recognize each other culture program human capital 10-K 2025",both,10-K,1,0
+"""President's Circle"" OR ""Excellence Awards"" OR ""Values in Action"" OR ""Living our values"" awards employees human capital 10-K 2025",both,10-K,1,0
+"""innovation awards"" OR ""innovation program"" employees submit ideas recognized human capital 10-K 2025 insurance OR healthcare",both,10-K,1,1
+"""open door policy"" ""senior leaders"" ""town halls"" ""employee feedback"" ""suggestion"" human capital 10-K 2025 semiconductor equipment",both,10-K,1,2
+"""pulse survey"" results shared ""we acted"" OR ""action plans"" OR ""changes we made"" employees listening human capital 10-K 2025 airline OR hotel OR cruise",both,10-K,1,1
+"""mentorship"" ""reverse mentoring"" OR ""shadow board"" OR ""junior board"" employees advise executives human capital 10-K 2025",both,10-K,1,1
+"employees ""ideas"" ""AI"" idea challenge OR ""AI champions"" OR ""AI hackathon"" internal employee participation human capital 10-K 2025",both,10-K,1,0
+"""employee ideas"" OR ""suggestions from employees"" safety improvements implemented frontline ""stop work"" empowerment human capital 10-K 2025 utility OR refining",both,10-K,1,0
+"""anonymous"" employee ""question"" platform OR channel leadership responds publicly human capital 10-K 2025 REIT OR homebuilder OR insurer",both,10-K,1,0
+"""employee council"" OR ""associate council"" OR ""colleague council"" OR ""employee forum"" advises management human capital 10-K 2025",both,10-K,1,0
+"""roundtables"" with executives ""listening sessions"" employees across locations human capital 10-K 2025 bank holding",both,10-K,1,0
+"""employee-led"" ""innovation"" OR ""improvement"" committees or teams generate ideas leadership acts human capital 10-K 2025 hospital OR clinic",both,10-K,1,0
+bank employee resource groups Juneteenth Black History Month events human capital 10-K 2025 New York OR New Jersey,both,10-K,1,1
+"bank employees ideas innovation ""suggestion"" program town hall CEO human capital 10-K 2025 Pennsylvania OR Ohio OR Indiana",both,10-K,1,1
+bank employee recognition awards ERGs heritage human capital 10-K 2025 Illinois OR Wisconsin OR Michigan OR Minnesota,both,10-K,1,0
+bank employee listening town hall feedback ideas acted human capital 10-K 2025 Georgia OR Florida OR Alabama OR Tennessee,both,other,1,1
+"bank holding company employees recognized awards ceremony ""associate of the year"" OR ""peer awards"" human capital 10-K 2025 Virginia OR North Carolina",both,10-K,1,0
+bank employee recognition awards town hall ideas human capital 10-K 2025 Texas OR Oklahoma OR Colorado OR Arizona,both,10-K,1,0
+bank employees recognition program awards values nominated human capital 10-K 2025 California OR Washington OR Oregon,both,10-K,1,0
+"savings bank thrift holding employees recognized ""employee of the"" awards ideas committee human capital 10-K 2025 Massachusetts OR Connecticut OR Maine",both,10-K,1,0
+insurer employees recognition awards ERGs town hall ideas human capital 10-K 2025 property casualty OR life,both,10-K,1,0
+REIT employees recognition awards ideas town hall employee resource groups human capital 10-K 2025 apartments OR office OR industrial,both,10-K,1,0
+biotech OR biopharma employees ideas town hall recognition awards employee resource groups human capital 10-K 2025 Cambridge OR San Diego OR Boston,both,10-K,1,2
+consumer products OR apparel brand employees recognition awards town hall ERGs heritage months human capital 10-K 2025,both,10-K,1,1
+oil gas OR coal OR mining employees recognition awards ideas town hall ERGs human capital 10-K 2025 field employees,both,10-K,1,1
+"restaurant team members recognition awards ideas ""listening"" CEO visits restaurants human capital 10-K fiscal 2025 casual dining",both,10-K,1,0
+education company teachers staff recognition awards town halls ideas employee resource groups human capital 10-K 2025 university OR online,both,10-K,1,0
+staffing company internal employees recognition awards ERGs Juneteenth town hall human capital 10-K 2025 Robert Half OR Kforce OR Kelly OR TrueBlue,both,10-K,1,0
+airline employees recognition awards business resource groups town halls CEO human capital 10-K 2025 flight attendants pilots ideas,both,10-K,1,0
+homebuilder employees recognition awards ideas town hall resource groups human capital 10-K 2025 builder culture,both,10-K,1,0
+hospital operator OR senior living employees recognition awards town hall ideas ERGs human capital 10-K 2025 caregivers,both,10-K,1,0
+packaging OR paper OR containers manufacturer employees recognition awards suggestions ERGs human capital 10-K 2025 plant employees,both,10-K,1,0
+"""speak up"" award OR recognition employees who raise concerns culture program human capital 10-K 2025",both,10-K,1,1
+"""volunteer"" OR ""community service"" award employees recognized ""values"" nominated human capital 10-K 2025 insurer OR bank OR utility",both,10-K,1,1
+"""employee resource groups"" ""Pride"" ""Black"" ""Latino"" ""Asian"" ""women"" events hosted celebrations heritage month human capital 10-K 2025 tech OR software",both,10-K,1,3
+"""Veterans Day"" OR ""Memorial Day"" OR ""Pride Month"" OR ""Women's History Month"" employees events celebrate human capital 10-K 2025 manufacturer",both,10-K,1,1
+"employees ""hackathons"" OR ""hack week"" OR ""innovation sprints"" OR ""game jam"" held human capital 10-K 2025",both,10-K,1,1
+"""town hall"" quarterly ""all employees"" CEO ""questions"" submitted anonymously human capital 10-K 2025 software OR internet",both,10-K,1,1
+"""good catch"" OR ""near miss"" OR ""stop work"" employees recognized rewarded awards program human capital 10-K 2025 chemicals OR industrial OR utility",both,10-K,1,0
+"employee ""innovation"" awards OR ""innovation recognition"" patents inventors recognized annual human capital 10-K 2025 technology OR medical",both,10-K,1,0
+"""employee feedback"" ""led to"" OR ""resulted in"" changes benefits OR schedules OR policy implemented in response human capital 10-K 2025",both,10-K,1,0
+"""employee resource groups"" funded budget ""executive sponsor"" business impact ideas presented to leadership human capital 10-K 2025",both,10-K,1,0
+"""employee resource groups"" ""Black"" ""Latino"" ""Asian"" ""Pride"" ""Women"" ""Veterans"" named human capital 10-K 2025 internet OR cybersecurity OR SaaS",both,10-K,1,0
+"""colleague resource groups"" OR ""associate resource groups"" OR ""team member resource groups"" named human capital 10-K 2025",both,10-K,1,1
+"""inclusion councils"" OR ""diversity councils"" employee-led events speakers heritage human capital 10-K 2025 manufacturing OR medical",both,10-K,1,0
+"""inclusion networks"" OR ""affinity groups"" OR ""community networks"" named employees heritage months human capital 10-K 2025 retailer OR grocery",both,10-K,1,1
+"employees ""ideas"" ""voice"" ""open forums"" OR ""office hours"" with executives human capital 10-K 2025 software company",both,10-K,1,1
+"employee networks ""Women in Technology"" OR ""Black Professionals"" OR ""Hispanic"" OR ""Pride Alliance"" networks human capital 10-K 2025 financial technology OR payments",both,10-K,1,0
+"""affinity groups"" OR ""employee networks"" named groups celebrations events human capital 10-K 2025 oil gas OR chemical OR steel",both,10-K,1,0
+"""Hack Days"" OR ""hack day"" OR ""innovation day"" OR ""maker week"" employees projects human capital 10-K 2025 internet OR gaming OR e-commerce",both,10-K,1,0
+"""employee suggestion"" OR ""suggestion box"" OR ""suggestion system"" OR ""suggestion program"" human capital 10-K 2025 small company",both,10-K,1,0
+"""suggestion"" employees ""innovation"" ""mailbox"" OR ""email"" OR ""portal"" CEO reads responds human capital 10-K 2025",both,10-K,1,0
+"exhibit 13 annual report 2025 associates recognized ""culture"" awards listening sessions town hall ideas credit union OR bank",both,other,1,3
+"2026 proxy statement human capital oversight CEO ""town halls"" ""listening sessions"" employees ideas board hears from employees",both,other,1,1
+"2026 proxy statement culture ""employee recognition"" awards ""Juneteenth"" OR ""heritage"" employees celebrations board culture committee",both,10-K,1,0
+"2025 annual report shareholder letter CEO employees ""idea"" program OR ""innovation challenge"" OR ""hackathon"" thanks employees ideas implemented",both,10-K,1,0
+"proxy statement directors ""met with employees"" OR ""employee roundtables"" OR ""skip-level"" board listens to employees 2026",both,10-K,1,0
+8-K OR press release 2026 company announces employee recognition awards winners peer-nominated annual awards employees honored,both,10-K,1,0
+"annual report 2025 ""employee spotlight"" OR ""employee stories"" recognition awards employees honored values bank holding company",both,10-K,1,0
+"annual report 2025 community bank employees ""Juneteenth"" OR ""Black History Month"" OR ""heritage"" celebrated associates",both,10-K,1,0
+"annual report 2025 bank ""Idea"" OR ""suggestions"" employees ""Innovation Lab"" OR ""idea program"" associates submitted ideas implemented",both,10-K,1,0
+"annual report 2025 employees ""recognition"" ""awards"" ""Employee of the Year"" winners bank shareholders letter honored",both,10-K,1,0
+"annual report 2025 ""listening"" employees ""CEO"" ""roundtables"" OR ""town halls"" OR ""site visits"" culture manufacturing OR energy company",both,10-K,1,2
+"proxy statement 2025 culture ""Great Place"" employees ""recognition"" ""idea"" ""suggestion"" ""CEO"" listening human capital highlights utility OR energy",both,10-K,1,1
+"exhibit 99 2026 employees recognition awards ""Founder"" OR ""Values"" OR ""Spirit"" annual celebration employees honored company culture",both,10-K,1,1
+"annual report 2025 ""our people"" employees recognition awards ""peer"" nominated celebrated bank OR insurance associates culture section",both,10-K,1,0
+"annual report 2025 employees ERGs ""Employee Resource Groups"" celebrated heritage months Juneteenth retail OR consumer company letter to shareholders",both,10-K,1,0
+"annual report 2025 ""innovation"" ""employee"" ""ideas submitted"" OR ""ideas generated"" OR ""idea challenge"" healthcare OR pharma OR devices",both,10-K,1,0
+"proxy statement 2026 ""employee engagement"" ""town halls"" CEO ""recognition"" program named awards employees nominated compensation committee human capital",both,10-K,1,0
+"sustainability report OR ESG report 2025 employees ""idea"" program OR ""suggestion"" OR ""innovation challenge"" submitted implemented recognized",both,10-K,1,0
+"corporate responsibility report 2025 exhibit employees ""Juneteenth"" OR ""Black History Month"" OR ""Pride Month"" ERG events attended participants",both,10-K,1,0
+"investor day OR investor presentation 2026 culture employees ""recognition"" ""town halls"" ""ideas"" engagement people slide hackathon",both,10-K,1,0
+driver of the month trucking 2026,credit,company_newsroom,1,1
+employee spotlight electric cooperative 2026,credit,company_newsroom,1,0
+employee of the month transit agency 2026,credit,company_newsroom,1,1
+employee of the year 2026 Iowa company announces,credit,earned_media,1,1
+employee spotlight series community bank 2026,credit,earned_media,1,0
+Black History Month 2026 employees honored hospital Georgia,credit,company_newsroom,1,0
+employee of the month program port authority 2026,credit,company_newsroom,1,0
+team member spotlight hotel 2026,credit,company_newsroom,1,0
+"""fiscal 2026"" associates town halls CEO leadership communication employee feedback human capital 10-K bank OR insurance OR finance",both,10-K,1,2
+"""fiscal 2026"" employee ideas OR suggestions OR ""continuous improvement"" program frontline employees human capital 10-K distribution OR logistics",both,10-K,1,1
+"""fiscal 2026"" veterans OR women OR multicultural OR LGBTQ employee networks launched human capital 10-K services OR healthcare",both,10-K,1,1
+"""fiscal 2026"" team members recognition program awards restaurants OR stores human capital 10-K ""team member"" appreciation",both,10-K,1,0
+"""fiscal 2026"" colleagues employee resource groups executive sponsors membership percent human capital 10-K healthcare OR pharma",both,10-K,1,0
+"""fiscal 2026"" employees ""global town hall"" OR ""all-hands"" OR ""all hands"" leadership Q&A human capital 10-K technology",both,10-K,1,0
+"""fiscal 2026"" recognition ""peer-to-peer"" OR ""spot awards"" OR ""service awards"" employees human capital 10-K manufacturing",both,10-K,1,0
+"""2026"" 10-K employees ""culture"" ""recognition"" ""awards"" ""annual"" ceremony OR celebration company-wide human capital banks fiscal year ended June 30, 2026",both,10-K,1,0
+"10-K fiscal year ended March 31, 2026 employees recognition awards ERGs town halls hackathon human capital technology OR pharma",both,10-K,1,0
+county employee innovation awards 2026,voice,company_newsroom,1,0
+health system shark tank 2026,voice,company_newsroom,1,0
+state DOT innovations challenge,voice,company_newsroom,1,0
+AI hackathon 2026,voice,company_newsroom,1,1
+university staff innovation award,voice,company_newsroom,1,1
+"""culture ambassadors"" OR ""culture champions"" OR ""culture committee"" employees volunteer drive engagement human capital 10-K 2025",both,10-K,1,1
+"""Black History Month"" 10-K 2025 employees events speakers panel company human capital",both,10-K,1,2
+"""employee-driven"" OR ""grassroots"" initiatives ideas employees propose ""green team"" OR ""wellness committee"" OR ""social committee"" human capital 10-K 2025",both,10-K,1,1
+"""Kudos"" OR ""Bravo"" OR ""High Five"" OR ""Applause"" OR ""Shout Out"" employee recognition program named human capital 10-K 2025",both,10-K,1,0
+"employees ""recognized"" ""values"" quarterly ""ceremony"" OR ""luncheon"" OR ""banquet"" OR ""gala"" honoring employees human capital 10-K 2025",both,10-K,1,0
+"""CEO"" ""monthly"" OR ""weekly"" message OR video OR ""fireside chat"" employees questions human capital 10-K 2025",both,10-K,1,0
+"""Juneteenth"" 10-K 2025 company observes OR recognizes OR holiday employees human capital manufacturing OR technology OR energy",both,10-K,1,0
+"""Hispanic Heritage Month"" OR ""Asian American Pacific Islander Heritage Month"" OR ""Native American Heritage Month"" employees events 10-K 2025 human capital",both,10-K,1,0
+employee spotlight 2026 credit union,credit,press_release,1,1
+employee spotlight 2026 engineering firm,credit,company_newsroom,1,1
+employee of the month 2026 airport,credit,company_newsroom,1,1
+employee of the year 2026 Ohio company recognizes,credit,company_newsroom,1,0
+employee spotlight 2026 county utilities water,credit,company_newsroom,1,0
+team member of the month 2026 dairy food processor,credit,company_newsroom,1,1
+employee spotlight 2026 school district,credit,company_newsroom,1,2
+employee spotlight 2026 library,credit,company_newsroom,1,2
+listening tour CEO trucking,both,10-K,1,0
+Culture Champion utility,both,10-K,1,0
+Eureka innovation program,both,10-K,1,0
+employee suggestion insurer town halls,both,10-K,1,1
+ideas program homebuilder recognition,both,10-K,1,0
+peer recognition awards REIT,both,10-K,1,0
+Juneteenth Black History Month BRG restaurant,both,10-K,1,0
+innovation challenge software,both,10-K,1,0
+continuous improvement idea food award,both,10-K,1,0
+auto parts building products ideas recognition,both,10-K,1,0
+suggestion town halls insurer / listening sessions energy,both,10-K,1,0
+listening sessions energy Houston,both,10-K,1,0
+Idea Bank bank holding,both,10-K,1,0
+hackathon semiconductor,both,10-K,1,0
+spot awards medical device,both,10-K,1,0
+ERG Juneteenth airline,both,10-K,1,0
+Employee of the Quarter hospital,both,10-K,1,0
+hackathon biotech software,both,10-K,1,0
+staffing President's Club,both,10-K,1,0
+manufacturer employee ideas implemented 2026,voice,company_newsroom,1,0
+state employees innovation awards 2026,voice,company_newsroom,1,0
+school district staff innovation awards 2026,voice,company_newsroom,1,1
+good catch award 2026,voice,company_newsroom,1,2
+construction ideas submitted,voice,company_newsroom,1,0
+employee spotlight 2026 ski resort team member,credit,earned_media,1,1
+employee of the year 2026 home builder recognizes,credit,press_release,1,1
+employee spotlight 2026 architecture firm,credit,earned_media,1,1
+employee of the month 2026 funeral home cemetery,credit,company_newsroom,1,0
+employee spotlight 2026 brewery team,credit,company_newsroom,1,0
+employee of the year 2026 auto dealership,credit,company_newsroom,1,0
+employee of the year 2026 Pennsylvania company honors,credit,company_newsroom,1,0
+employee of the year 2026 Wisconsin company honors,credit,company_newsroom,1,0
+employee of the year 2026 Tennessee company honors,credit,company_newsroom,1,0
+employee recognition 2026 steel plastics printing manufacturer employee of the month,credit,company_newsroom,1,0
+kudos peer recognition platform,both,10-K,1,0
+CEO roundtable skip-level bank Texas,both,10-K,1,1
+frontline ideas implemented,both,10-K,1,0
+Hall of Fame Founders Award trucking,both,10-K,1,0
+innovation council utility Ohio,both,10-K,1,0
+Juneteenth event software Atlanta,both,10-K,1,0
+Shark Tank pitch,both,10-K,1,0
+Heritage Month ERG aerospace,both,10-K,1,0
+ideas portal pharma,both,10-K,1,0
+employee of year community bank Virginia,both,10-K,1,0
+hospital innovation challenge 2026,voice,company_newsroom,1,0
+fast company best workplaces 2026,voice,company_newsroom,1,0
+city employee innovation Ohio,voice,company_newsroom,1,1
+Mayo Cleveland Clinic frontline,voice,company_newsroom,1,0
+innovation challenge employees 2026,voice,company_newsroom,1,0
+utility airline idea program,voice,company_newsroom,1,1
+Juneteenth 2026 company employees celebrate Texas,credit,company_newsroom,1,0
+employee spotlight 2026 hotel resort associate of the month,credit,company_newsroom,1,1
+employee resource groups 2026 company celebrates employees ERG awards,credit,press_release,1,0
+employee spotlight 2026 construction company employee of the month,credit,company_newsroom,1,2
+Black History Month 2026 employee recognition bank,credit,company_newsroom,1,0
+employee of the year 2026 Minnesota company,credit,company_newsroom,1,0
+employee of the year 2026 Michigan company,credit,company_newsroom,1,0
+driver of the year 2026 trucking company announces,credit,company_newsroom,1,0
+employee spotlight 2026 farm cooperative,credit,company_newsroom,1,0
+employee recognition 2026 title escrow company employee of the year,credit,company_newsroom,1,0
+employee of the year 2026 Georgia company,credit,company_newsroom,1,1
+employee of the month 2026 police fire department city,credit,company_newsroom,1,2
+employee spotlight 2026 Nebraska Kansas company,credit,company_newsroom,1,1
+employee of the year 2026 Alabama Mississippi company,credit,company_newsroom,1,0
+employee of the year 2026 Oregon Washington company,credit,company_newsroom,1,0
+university staff ideas fund 2026,voice,company_newsroom,1,0
+library staff innovation grant,voice,company_newsroom,1,1
+named ERGs Black Latino Pride Veterans,both,10-K,1,0
+President's Award retailer fiscal 2026,both,10-K,1,0
+peer-to-peer recognition fiscal 2026 May June,both,10-K,1,0
+Good Catch fiscal 2026,both,10-K,1,0
+Hack Days Hack Week,both,10-K,1,0
+Ask the CEO portal,both,10-K,1,0
+suggestion box March 2026,both,10-K,1,0
+Exhibit 13 bank recognition ideas,both,10-K,1,0
+2026 proxy ideas program town hall,both,10-K,1,0
+Impressions employee idea fiscal 2026,both,10-K,1,0
+community college innovation grants 2026,voice,company_newsroom,1,3
+school district mini-grants 2026,voice,company_newsroom,1,1
+ERG names software FY Jan 2026,both,10-K,1,0
+listening session CEO fiscal 2026,both,10-K,1,2
+suggestion program ideas implemented manufacturing fiscal 2026,both,10-K,1,1
+2026 ARS bank ideas recognition quarterly honorees,both,10-K,1,1
+hackathon FY April 2026,both,10-K,1,0
+Juneteenth Black History fiscal 2026 consumer,both,10-K,1,0
+Values Spirit Excellence Award healthcare fiscal 2026,both,10-K,1,0
+AMA town halls semiconductor equipment,both,10-K,1,0
+ERG veterans networks restaurant fiscal 2026,both,10-K,1,0
+employee ideas staffing education logistics,both,10-K,1,0
+spark tank 2026,voice,company_newsroom,1,1
+hospital shark tank 2026 CEO,voice,company_newsroom,1,1
+retail associates ideas 2026,voice,company_newsroom,1,0
+water public works innovation 2026,voice,company_newsroom,1,2
+AI hackathon non-engineers 2026,voice,company_newsroom,1,3
+ERG Juneteenth fiscal 2026 March,both,10-K,1,0
+hospital senior living ideas Daisy,both,10-K,1,1
+Core Values Above and Beyond trucking,both,10-K,1,0
+utility town hall ideas awards nominate,both,10-K,1,2
+innovation award medical technology 2026,both,10-K,1,0
+CEO Council advisory council bank insurer,both,10-K,1,0
+Heritage Month bank holding,both,10-K,1,0
+hackathon fintech cybersecurity,both,10-K,1,0
+mining steel packaging suggestion,both,10-K,1,0
+REIT homebuilder affinity Juneteenth,both,10-K,1,0
+manufacturer employee ideas 2026,voice,company_newsroom,1,0
+stop work authority 2026,voice,company_newsroom,1,1
+engineering architecture innovation 2026,voice,company_newsroom,1,0
+Colorado state innovation challenge,voice,company_newsroom,1,0
+service anniversary peer recognition insurer,both,10-K,1,1
+listening roundtables biotech CEO,both,10-K,1,0
+employee-led networks Black Latino,both,10-K,1,0
+Culture Award nominate peers community bank,both,10-K,1,0
+recognition Pride Month ERGs healthcare device,both,10-K,1,0
+President's Club CEO Award,both,10-K,1,0
+Employee of the Month restaurant hotel,both,10-K,1,0
+innovation fund lab ideation insurer,both,10-K,1,0
+speak up open forum software,both,10-K,1,0
+chemicals building products lean ideas,both,10-K,1,0
+school district employee of the year 2026 classified staff recognized superintendent,credit,other,1,4
+ski resort employee of the year 2026 Colorado recognition,credit,other,1,1
+port authority employee spotlight series 2026,credit,company_newsroom,1,0
+funeral home employee of the year 2026 team member recognized,credit,company_newsroom,1,0
+brewery employee of the month 2026 team member spotlight,credit,company_newsroom,1,0
+auto dealer group employee of the year 2026 awards team members,credit,company_newsroom,1,0
+title escrow company employee of the year 2026 recognition,credit,company_newsroom,1,0
+dairy employee of the year 2026 recognized Wisconsin,credit,company_newsroom,1,0
+steel company employee spotlight 2026 Alabama team member recognition,credit,company_newsroom,1,0
+printing company employee of the month 2026 Ohio,credit,company_newsroom,1,0
+bank holding ERG,both,10-K,1,0
+utility ERG,both,10-K,1,0
+meddevice culture,both,10-K,1,1
+restaurant listening,both,10-K,1,1
+retailer impressions,both,10-K,1,0
+airline ERG,both,10-K,1,1
+REIT juneteenth,both,10-K,1,0
+insurer suggestion,both,10-K,1,0
+semi innovation,both,10-K,1,0
+homebuilder suggestion,both,10-K,1,0
+hospital shark tank employee innovation pitch 2026 health system,voice,company_newsroom,1,0
+company-wide AI hackathon employees 2026 winning ideas implemented,voice,company_newsroom,1,0
+construction company employee idea submitted program recognition 2026,voice,earned_media,1,0
+stop work authority recognition award employee good catch 2026 construction,voice,earned_media,1,0
+county employees innovation awards 2026 Virginia OR Ohio OR Michigan frontline idea,voice,other,1,0
+manufacturing plant employee ideas implemented 2026 continuous improvement program results,voice,company_newsroom,1,0
+state employee innovation awards 2026 Texas state agency ideas,voice,company_newsroom,1,0
+school district staff innovation grants 2026 teachers ideas funded,voice,company_newsroom,1,0
+electric cooperative employee idea program innovation 2026,voice,company_newsroom,1,0
+farm cooperative employees ideas innovation challenge 2026,voice,company_newsroom,1,0
+parks and recreation department employee of the year 2026 city Oregon,credit,other,1,1
+water district employee of the year 2026 board recognizes,credit,other,1,1
+rural hospital employee of the year 2026 Kansas recognized CEO,credit,other,1,1
+Black History Month 2026 employee celebration school district Mississippi,credit,other,1,1
+airport employee of the year 2026 recognized Montana,credit,other,1,0
+farm cooperative employee of the year 2026 Iowa recognized,credit,company_newsroom,1,0
+public power utility employee of the year 2026 Nebraska,credit,company_newsroom,1,0
+minor league baseball team employee of the year 2026 front office staff award,credit,company_newsroom,1,0
+museum employee spotlight series 2026 staff Black History Month,credit,company_newsroom,1,0
+zoo employee of the year 2026 keeper recognized,credit,company_newsroom,1,0
+education hackathon,both,10-K,1,1
+aerospace innovation challenge,both,10-K,1,0
+gaming casino ERG,both,10-K,1,1
+energy ERG black latino,both,10-K,1,0
+staffing ERG,both,10-K,1,0
+packaging ideas,both,10-K,1,0
+chemicals BRG,both,10-K,1,2
+food juneteenth,both,10-K,1,0
+building products peer,both,10-K,1,0
+auto parts speak up,both,10-K,1,0
+employee spotlight series 2026 credit union Michigan team member,credit,earned_media,1,1
+employee of the month 2026 transit agency bus operator recognized Washington,credit,company_newsroom,1,0
+employee of the year 2026 county government Georgia announces,credit,company_newsroom,1,1
+library employee of the year 2026 city library staff recognized Texas,credit,company_newsroom,1,1
+Black History Month 2026 employee event hospital Louisiana,credit,company_newsroom,1,0
+employee resource group celebrates 2026 manufacturer Indiana employees honored,credit,company_newsroom,1,0
+team member of the year 2026 grocery chain Pennsylvania recognized,credit,company_newsroom,1,0
+employee of the year 2026 nursing home senior living Minnesota honored,credit,company_newsroom,1,0
+bank employee of the year 2026 Kentucky recognized president said,credit,company_newsroom,1,0
+Juneteenth 2025 employee celebration company honors employees New Mexico,credit,company_newsroom,1,0
+hospital innovation pitch competition frontline staff winners 2026 funded,voice,company_newsroom,1,0
+ISD staff innovation grant awarded teachers 2026 Texas educational foundation,voice,other,1,2
+employees pitch ideas to executives shark tank company 2026 funded winning idea launch,voice,company_newsroom,1,1
+hackathon employees 2026 bank OR insurer OR utility US ideas adopted CEO said,voice,company_newsroom,1,0
+innovation challenge all employees submit ideas 2026 launched company ideas received,voice,company_newsroom,1,0
+"employee suggestion program saved plant ""ideas"" implemented manufacturer announces 2026 Ohio",voice,company_newsroom,1,0
+city employees innovation award 2026 idea saved taxpayers Arizona OR Georgia OR Florida,voice,company_newsroom,1,0
+state agency employee idea program Governor award innovation 2026 Kentucky OR Indiana OR Tennessee OR Oklahoma,voice,company_newsroom,1,0
+good catch award employee speaking up recognized plant safety 2026 manufacturer,voice,company_newsroom,1,0
+"frontline workers ideas ""idea"" program nurses OR drivers OR operators implemented 2026 press release",voice,company_newsroom,1,0
+telecom ERG,both,10-K,1,0
+hospital DAISY,both,10-K,1,1
+consumer products listening,both,10-K,1,0
+ohio innovation challenge,both,10-K,1,1
+shipping trucking recognition,both,10-K,1,0
+biotech peer recognition,both,10-K,1,0
+texas bank suggestions,both,10-K,1,0
+software hackathon black women tech,both,10-K,1,0
+oil gas pipeline ERG,both,10-K,1,0
+industrial suggestion,both,10-K,1,0
+employee recognition awards 2026 shipyard OR port workers honored South Carolina,credit,company_newsroom,1,1
+employee spotlight 2026 community college staff recognized Tennessee,credit,company_newsroom,1,2
+employee of the year 2026 police OR fire department civilian employee Nevada city,credit,earned_media,1,2
+employee of the year 2026 hotel resort associate recognized Hawaii,credit,earned_media,1,1
+employee of the month 2026 distillery OR winery team member Virginia,credit,company_newsroom,1,0
+Black History Month 2026 employee spotlight utility company North Carolina,credit,company_newsroom,1,0
+employee of the year 2026 electric cooperative lineman recognized Oklahoma,credit,company_newsroom,1,0
+employee of the year 2026 homebuilder OR construction company Arizona honored,credit,company_newsroom,1,0
+employee of the year 2026 food bank OR nonprofit staff recognized Maine,credit,company_newsroom,1,0
+Employee of the Month 2026 insurance agency OR mutual insurer Vermont New Hampshire,credit,company_newsroom,1,0
+university staff innovation award idea program employees 2026 implemented savings,voice,press_release,1,1
+utility employees innovation challenge 2026 ideas submitted frontline linemen,voice,earned_media,1,1
+hackathon employees August 2026 company announces winners ideas to be built into product,voice,earned_media,1,1
+"""employee ideas"" implemented plant 2026 manufacturer news lean suggestion awards employees paid",voice,other,1,0
+"""stop work"" authority employee recognized award contractor 2026 safety stand down speak up",voice,company_newsroom,1,1
+county government employee innovation program 2026 Minnesota OR Wisconsin OR Iowa employees ideas implemented,voice,company_newsroom,1,0
+"health system employee idea program ""ideas"" nurses implemented 2026 innovation fund staff-led",voice,company_newsroom,1,0
+transit agency OR airport employee idea program recognized operators suggestion 2026,voice,company_newsroom,1,0
+food manufacturer OR dairy employees idea program implemented ideas savings 2026,voice,company_newsroom,1,0
+retailer OR restaurant chain store employees ideas program implemented nationwide 2026 team member idea,voice,company_newsroom,1,0
+"nonprofit OR hospital ""good catch"" OR ""great catch"" award employee 2026 patient safety speak up recognized",voice,company_newsroom,1,0
+exhibit 13 bank suggestion juneteenth,both,other,1,0
+proxy 2026 ERG listening CEO,both,other,1,1
+california juneteenth,both,10-K,1,1
+illinois chicago listening tour,both,10-K,1,1
+medtech ideas challenge,both,10-K,1,1
+apparel footwear ERG listening,both,10-K,1,0
+georgia atlanta ERG,both,10-K,1,0
+NC VA anonymous channel,both,10-K,1,0
+fintech hack week,both,10-K,1,0
+NY pride black network town hall,both,10-K,1,0
+employee of the year 2026 Connecticut OR Rhode Island OR Massachusetts town employee honored,credit,company_newsroom,1,1
+team member of the month 2026 casino resort OR tribal enterprise recognized,credit,earned_media,1,2
+employee of the year 2026 Florida OR Louisiana port OR airport authority employee honored,credit,company_newsroom,1,0
+employee of the year 2026 Delaware OR Maryland OR West Virginia county employee honored,credit,company_newsroom,1,1
+employee of the year 2026 Illinois OR Wisconsin village employee recognized board,credit,earned_media,1,1
+employee of the year 2026 New York OR New Jersey municipal utilities authority employee honored,credit,company_newsroom,1,1
+employee of the year 2026 city government Idaho OR Utah OR Wyoming honored,credit,company_newsroom,1,0
+employee of the year 2026 hospital Alaska OR North Dakota OR South Dakota,credit,company_newsroom,1,0
+employee recognition 2026 school district Missouri OR Arkansas bus driver of the year,credit,company_newsroom,1,0
+Black History Month 2026 staff recognition city government Alabama OR Georgia OR South Carolina employees,credit,company_newsroom,1,0
+employee of the year 2026 Oklahoma Conservation Commission,credit,company_newsroom,1,1
+employee of the year 2026 Texas OR Oklahoma OR Kansas company CEO,credit,company_newsroom,1,0
+employee spotlight series 2026 funeral OR cemetery OR dairy OR brewery Pennsylvania Ohio,credit,company_newsroom,1,0
+employee of the year 2026 California OR Oregon OR Washington water OR power district,credit,company_newsroom,1,0
+Black History Month 2026 employees honored company Michigan OR Ohio OR Indiana,credit,company_newsroom,1,0
+employee of the year 2026 Colorado OR Montana OR New Mexico OR Nebraska co-op OR hospital,credit,company_newsroom,1,0
